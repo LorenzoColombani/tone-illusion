@@ -1,0 +1,12 @@
+/* Full-bleed reset so the component's 100vh gradient reaches the screen edges,
+   matching the artifact's sandbox. The component owns all other styling. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* Matches the gradient's starting color to avoid a white flash before mount. */
+  background: #667eea;
+}
