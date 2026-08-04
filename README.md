@@ -1,5 +1,7 @@
 # The Text Tone Illusion
 
+by [Lorenzo Colombani](https://www.linkedin.com/in/locolombani/) · [entity document](https://github.com/LorenzoColombani/lorenzo-colombani)
+
 An interactive demo of why nearly half of all text messages are misread — even though both sender and receiver are ~90% sure they got the tone right. Based on *"Egocentrism over e-mail: Can we communicate as well as we think?"* (Kruger, Epley, Parker & Ng).
 
 **Live:** https://lorenzocolombani.github.io/tone-illusion/
